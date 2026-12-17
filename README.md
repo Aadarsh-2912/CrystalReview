@@ -89,20 +89,3 @@ npm test
 ```powershell
 npm run lint
 ```
-
-## What it doesn't do (yet)
-
-I kept this to a prototype, and these are the gaps I know about:
-
-- The login is hardcoded, as the brief allowed. The demo password is shown on screen, so this is not
-  real security.
-- There is only one manager.
-- The AI is only as good as the notes. If a manager never writes any, there is nothing to draft from.
-- The employee's name is removed before text is sent to Gemini, but other names typed into a note
-  are not.
-- Google may use free-tier data to improve its products, so real reviews would need a paid plan.
-- The AI endpoint has no rate limit, and the free tier is sometimes busy. You can always write the
-  review by hand.
-
-With more time I'd add proper sign-in, let employees rate themselves before the review so the two
-views can be compared, and send the manager a weekly nudge about people with no notes.
