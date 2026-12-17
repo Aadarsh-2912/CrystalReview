@@ -53,7 +53,6 @@ api/         one file per endpoint
 server-lib/  database, sessions, validation and the AI prompts
 src/         the React app
 supabase/    table definitions and sample data
-tests/       API tests
 ```
 
 ## Running it locally
